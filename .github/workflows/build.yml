@@ -8,5 +8,5 @@ jobs:
     runs-on: ubuntu-22.04
     container: pagmo2/manylinux228_x86_64_with_deps
     steps:
-      - name: list disk usage
-        run: du --max-depth 3 /
+      - name: run df
+        run: df -h
